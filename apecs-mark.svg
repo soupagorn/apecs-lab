@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 366 212" width="366" height="212">
+<title>APECS Lab</title>
+<defs>
+<g id="mark">
+<path d="M132 28 92 103H67C34 103 31 144 59 144H142L128 177H59C-12 177 4 69 73 69H99Z"/>
+<path d="M225 19H300C374 19 368 127 300 127H268L211 173 266 92H295C320 92 321 52 294 52H211Z"/>
+<path d="M158 4H214L186 71H264L108 196 154 108 133 118H111Z"/>
+</g>
+</defs>
+<use href="#mark" transform="translate(-8 8)" fill="#050909"/>
+<use href="#mark" fill="#00b287"/>
+</svg>
