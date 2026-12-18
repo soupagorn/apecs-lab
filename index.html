@@ -283,7 +283,7 @@ return '<div class="switches">'+panels.map((a,j)=>'<button aria-pressed="'+(phas
 function solarFilm(featured){
 const label=t('ระบบติดตามดวงอาทิตย์สองแกน','Dual-Axis Solar Tracking System')
 return `<section class="solarFilm" aria-label="${label}">
-<video controls playsinline preload="none" poster="solar-cover.jpg" aria-label="${label} · Time-lapse" src="solar-tracking.mp4"><a href="solar-tracking.mp4">${label}</a></video>
+<video controls autoplay muted playsinline poster="solar-cover.jpg" aria-label="${label} · Time-lapse" src="solar-tracking.mp4"><a href="solar-tracking.mp4">${label}</a></video>
 <div><small>${featured?t('โครงงานเด่น','FEATURED PROJECT'):t('การทดสอบภาคสนาม','FIELD TEST')} · 2568-1 · 00:47</small>
 <h2>${featured?label:t('แผงปรับมุมตามดวงอาทิตย์อย่างไร','How the panel tracks the sun')}</h2>
 <p>${t('ชมภาพเร่งเวลาจากการทดสอบจริง สังเกตขอบแผงกลางภาพที่ค่อย ๆ เปลี่ยนมุมขณะดวงอาทิตย์เคลื่อนผ่านท้องฟ้า','Watch the panel at the centre of this field-test time-lapse. Its tilt changes as the sun moves across the sky.')}</p>
